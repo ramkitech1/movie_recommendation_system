@@ -1,0 +1,75 @@
+Explaination : 
+
+
+
+	1) Preprocess:
+	   reading csv file
+	   removing duplicates
+	   filling missing genre value NaN
+	   creating feature column so, that we can use these text for recommendation.
+  2)    recommender:
+             TfidfVectorizer  --  Used to convert text → numerical vectors.
+             TF-IDF converts them into numbers so ML algorithms can compare them.
+            
+              cosine_similarity -- Measures how similar two vectors are.
+              
+		1  -> very similar
+		0   -> not similar
+		Cosine similarity → 0.85 (high similarity)
+		e.g. 
+		Movie1 and Movie2 are very similar
+		Movie1 and Movie3 are not similar
+		
+		Getting similarity movies and sorting them which one getting highest similarity.
+		
+   3) Train model : 
+
+               traditional machine learning model like Logistic Regression or SVM not used here.
+              Here we use Content-Based Recommendation Model.
+                       
+				□ TF-IDF Vectorization
+				□ Cosine Similarity
+				
+              Trained model saved as .pkl file.
+
+	4) app.py : 
+                      
+                  Building app for this system that if user entered a movie ,it will return top 5 recommended movie.
+
+ 
+
+  5) sreamlite:
+           
+               Streamlit is a Python framework used to build web app for data science and machine learning projects without the help of HTML, CSS, or JavaScript. 
+              To Run --->   streamlit run streamlit_app.py
+
+
+
+
+RUN : 
+
+1 -- > run -- > train.py
+2  --> run  --> app/app.py
+
+For web /UI : run -->  streamlit run app/streamlit_app.py
+
+
+
+
+Task flow :
+     
+Movie Features
+      ↓
+TF-IDF Vectorization
+      ↓
+Cosine Similarity Matrix
+      ↓
+User selects movie
+      ↓
+Find similarity scores
+      ↓
+Sort by similarity
+      ↓
+Return top 5 similar movies
+
+

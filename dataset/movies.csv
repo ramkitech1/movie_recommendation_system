@@ -1,0 +1,221 @@
+movieId,title,genres
+1,The Dark Knight,Action Crime Drama
+2,Batman Begins,Action Crime Drama
+3,Joker,Crime Drama Thriller
+4,The Prestige,Drama Mystery Sci-Fi
+5,Interstellar,Adventure Drama Sci-Fi
+6,Inception,Action Sci-Fi Thriller
+7,Tenet,Action Sci-Fi Thriller
+8,Shutter Island,Drama Mystery Thriller
+9,The Matrix,Action Sci-Fi
+10,Man of Steel,Action Adventure Sci-Fi
+11,Avengers Endgame,Action Adventure Sci-Fi
+12,Avengers Infinity War,Action Adventure Sci-Fi
+13,Iron Man,Action Sci-Fi
+14,Iron Man 2,Action Sci-Fi
+15,Iron Man 3,Action Sci-Fi
+16,Thor,Action Fantasy
+17,Thor Ragnarok,Action Fantasy
+18,Captain America The First Avenger,Action Adventure
+19,Captain America Winter Soldier,Action Thriller
+20,Captain America Civil War,Action Sci-Fi
+21,Guardians of the Galaxy,Adventure Sci-Fi
+22,Guardians of the Galaxy Vol 2,Adventure Sci-Fi
+23,Doctor Strange,Fantasy Adventure
+24,Doctor Strange Multiverse of Madness,Fantasy Action
+25,Black Panther,Action Adventure
+26,Black Panther Wakanda Forever,Action Adventure
+27,Spider Man Homecoming,Action Adventure
+28,Spider Man Far From Home,Action Adventure
+29,Spider Man No Way Home,Action Adventure
+30,The Amazing Spider Man,Action Adventure
+31,The Amazing Spider Man 2,Action Adventure
+32,Justice League,Action Adventure
+33,Zack Snyders Justice League,Action Adventure
+34,Wonder Woman,Action Fantasy
+35,Wonder Woman 1984,Action Fantasy
+36,Aquaman,Action Adventure
+37,The Flash,Action Sci-Fi
+38,Green Lantern,Action Sci-Fi
+39,Suicide Squad,Action Crime
+40,The Suicide Squad,Action Crime
+41,Deadpool,Action Comedy
+42,Deadpool 2,Action Comedy
+43,X Men,Action Sci-Fi
+44,X Men Days of Future Past,Action Sci-Fi
+45,X Men Apocalypse,Action Sci-Fi
+46,X Men Dark Phoenix,Action Sci-Fi
+47,Logan,Action Drama
+48,The Wolverine,Action Drama
+49,Blade Runner, Sci-Fi Thriller
+50,Blade Runner 2049, Sci-Fi Thriller
+51,The Terminator,Sci-Fi Action
+52,Terminator 2 Judgment Day,Sci-Fi Action
+53,Terminator 3 Rise of Machines,Sci-Fi Action
+54,Terminator Salvation,Sci-Fi Action
+55,Terminator Dark Fate,Sci-Fi Action
+56,Avatar,Adventure Sci-Fi
+57,Avatar The Way of Water,Adventure Sci-Fi
+58,Titanic,Romance Drama
+59,The Notebook,Romance Drama
+60,La La Land,Romance Musical
+61,The Greatest Showman,Musical Drama
+62,Bohemian Rhapsody,Drama Music
+63,A Star Is Born,Drama Music
+64,Whiplash,Drama Music
+65,The Social Network,Drama Biography
+66,Steve Jobs,Drama Biography
+67,The Imitation Game,Drama Biography
+68,The Theory of Everything,Drama Biography
+69,Forrest Gump,Drama Romance
+70,Cast Away,Drama Adventure
+71,Saving Private Ryan,War Drama
+72,Dunkirk,War Drama
+73,1917,War Drama
+74,Gladiator,Action Drama
+75,Braveheart,War Drama
+76,Troy,Action Drama
+77,Kingdom of Heaven,Action Drama
+78,300,Action War
+79,The Last Samurai,Action Drama
+80,The Revenant,Adventure Drama
+81,The Hateful Eight,Crime Drama
+82,Django Unchained,Western Drama
+83,Once Upon a Time in Hollywood,Comedy Drama
+84,Pulp Fiction,Crime Drama
+85,Kill Bill Vol 1,Action Crime
+86,Kill Bill Vol 2,Action Crime
+87,Reservoir Dogs,Crime Thriller
+88,Inglourious Basterds,War Drama
+89,Se7en,Crime Thriller
+90,Fight Club,Drama Thriller
+91,Gone Girl,Thriller Drama
+92,Zodiac,Crime Thriller
+93,Prisoners,Crime Thriller
+94,The Girl with the Dragon Tattoo,Crime Thriller
+95,The Silence of the Lambs,Crime Thriller
+96,Hannibal,Crime Thriller
+97,Red Dragon,Crime Thriller
+98,The Conjuring,Horror Thriller
+99,The Conjuring 2,Horror Thriller
+100,Annabelle,Horror Thriller
+101,Annabelle Creation,Horror Thriller
+102,Annabelle Comes Home,Horror Thriller
+103,The Nun,Horror Thriller
+104,The Nun 2,Horror Thriller
+105,It,Horror Thriller
+106,It Chapter Two,Horror Thriller
+107,The Exorcist,Horror
+108,Insidious,Horror Thriller
+109,Insidious Chapter 2,Horror Thriller
+110,Insidious Chapter 3,Horror Thriller
+111,Insidious The Last Key,Horror Thriller
+112,A Quiet Place,Horror Sci-Fi
+113,A Quiet Place Part 2,Horror Sci-Fi
+114,Get Out,Horror Thriller
+115,Us,Horror Thriller
+116,Nope,Horror Sci-Fi
+117,The Ring,Horror Thriller
+118,The Grudge,Horror Thriller
+119,The Babadook,Horror Thriller
+120,Hereditary,Horror Thriller
+121,Midsommar,Horror Thriller
+122,Parasite,Drama Thriller
+123,Oldboy,Thriller Drama
+124,Train to Busan,Horror Action
+125,The Host,Horror Sci-Fi
+126,Memories of Murder,Crime Drama
+127,The Departed,Crime Thriller
+128,Goodfellas,Crime Drama
+129,The Godfather,Crime Drama
+130,The Godfather Part II,Crime Drama
+131,Scarface,Crime Drama
+132,Casino,Crime Drama
+133,Heat,Crime Thriller
+134,The Town,Crime Thriller
+135,American Gangster,Crime Drama
+136,The Irishman,Crime Drama
+137,The Wolf of Wall Street,Drama Biography
+138,Shutter Island,Thriller Mystery
+139,The Aviator,Drama Biography
+140,The Martian,Adventure Sci-Fi
+141,Gravity,Sci-Fi Thriller
+142,Arrival,Sci-Fi Drama
+143,Ex Machina,Sci-Fi Thriller
+144,Annihilation,Sci-Fi Thriller
+145,Edge of Tomorrow,Sci-Fi Action
+146,Pacific Rim,Sci-Fi Action
+147,Godzilla,Action Sci-Fi
+148,Kong Skull Island,Action Adventure
+149,Godzilla vs Kong,Action Sci-Fi
+150,Jurassic Park,Adventure Sci-Fi
+151,The Lost World Jurassic Park,Adventure Sci-Fi
+152,Jurassic World,Adventure Sci-Fi
+153,Jurassic World Fallen Kingdom,Adventure Sci-Fi
+154,Jurassic World Dominion,Adventure Sci-Fi
+155,The Lion King,Animation Adventure
+156,Frozen,Animation Musical
+157,Frozen 2,Animation Musical
+158,Toy Story,Animation Comedy
+159,Toy Story 2,Animation Comedy
+160,Toy Story 3,Animation Comedy
+161,Toy Story 4,Animation Comedy
+162,Finding Nemo,Animation Adventure
+163,Finding Dory,Animation Adventure
+164,Up,Animation Adventure
+165,Inside Out,Animation Adventure
+166,Coco,Animation Musical
+167,Encanto,Animation Musical
+168,Zootopia,Animation Adventure
+169,Moana,Animation Adventure
+170,Ratatouille,Animation Comedy
+171,The Incredibles,Animation Action
+172,The Incredibles 2,Animation Action
+173,Monsters Inc,Animation Comedy
+174,Monsters University,Animation Comedy
+175,Despicable Me,Animation Comedy
+176,Despicable Me 2,Animation Comedy
+177,Despicable Me 3,Animation Comedy
+178,Minions,Animation Comedy
+179,Minions Rise of Gru,Animation Comedy
+180,Kung Fu Panda,Animation Action
+181,Kung Fu Panda 2,Animation Action
+182,Kung Fu Panda 3,Animation Action
+183,How to Train Your Dragon,Animation Adventure
+184,How to Train Your Dragon 2,Animation Adventure
+185,How to Train Your Dragon 3,Animation Adventure
+186,Shrek,Animation Comedy
+187,Shrek 2,Animation Comedy
+188,Shrek the Third,Animation Comedy
+189,Shrek Forever After,Animation Comedy
+190,Madagascar,Animation Comedy
+191,Madagascar Escape 2 Africa,Animation Comedy
+192,Madagascar 3 Europes Most Wanted,Animation Comedy
+193,Ice Age,Animation Comedy
+194,Ice Age The Meltdown,Animation Comedy
+195,Ice Age Dawn of the Dinosaurs,Animation Comedy
+196,Ice Age Continental Drift,Animation Comedy
+197,Ice Age Collision Course,Animation Comedy
+198,The Secret Life of Pets,Animation Comedy
+199,The Secret Life of Pets 2,Animation Comedy
+200,Paddington,Family Comedy
+201,Paddington 2,Family Comedy
+202,Jumanji Welcome to the Jungle,Adventure Comedy
+203,Jumanji The Next Level,Adventure Comedy
+204,Ready Player One,Sci-Fi Adventure
+205,The Matrix Reloaded,Sci-Fi Action
+206,The Matrix Revolutions,Sci-Fi Action
+207,The Matrix Resurrections,Sci-Fi Action
+208,Alita Battle Angel,Sci-Fi Action
+209,Tron Legacy,Sci-Fi Adventure
+210,Oblivion,Sci-Fi Thriller
+211,Source Code,Sci-Fi Thriller
+212,Looper,Sci-Fi Thriller
+213,Minority Report,Sci-Fi Thriller
+214,Total Recall,Sci-Fi Action
+215,Elysium,Sci-Fi Action
+216,Chappie,Sci-Fi Action
+217,The Fifth Element,Sci-Fi Adventure
+218,Star Trek,Sci-Fi Adventure
+219,Star Trek Into Darkness,Sci-Fi Adventure
+220,Star Trek Beyond,Sci-Fi Adventure
